@@ -42,3 +42,35 @@ The following table lists the 19 functional user requirements. Requirement names
 | REQ-17 | Export Report | The student shall be able to download the monthly summary as a PDF or a CSV file. | Low | UC-9 |
 | REQ-18 | Saving Goal | The student shall be able to set a saving goal with a name, a target amount and a target date, and update the saved amount to see the progress. | Low | UC-12 |
 | REQ-19 | Manage User Accounts | The administrator shall be able to see the list of registered users, disable or enable an account, and delete an account. The administrator shall not see the transactions of the students. | Medium | UC-13 |
+## 4. Actor and Use Case Matrix
+
+An `X` indicates that the actor participates in the use case. The assignments follow Dagim Arega's Phase 2 member instructions: Student participates in UC-1 to UC-12, Administrator participates in UC-2 and UC-13, and Email Service (SMTP) participates in UC-2 for password-reset links.
+
+| Use case | Student | Administrator | Email Service (SMTP) |
+|---|:---:|:---:|:---:|
+| UC-1 — Register Account | X |  |  |
+| UC-2 — Login / Logout | X | X | X |
+| UC-3 — Add Income | X |  |  |
+| UC-4 — Record Expense | X |  |  |
+| UC-5 — Manage Categories | X |  |  |
+| UC-6 — Set Budget Limits | X |  |  |
+| UC-7 — View and Edit Transactions | X |  |  |
+| UC-8 — View Remaining Balance | X |  |  |
+| UC-9 — Generate Monthly Summary | X |  |  |
+| UC-10 — Compare Categories | X |  |  |
+| UC-11 — Show Budget Warning | X |  |  |
+| UC-12 — Set Saving Goal | X |  |  |
+| UC-13 — Manage User Accounts |  | X |  |
+
+## 5. Non-Functional Requirements
+
+The supplied SRS lists the following non-functional requirements:
+
+- NFR-1 — Performance
+- NFR-2 — Usability
+- NFR-3 — Security and Privacy
+- NFR-4 — Reliability and Data Accuracy
+- NFR-5 — Availability
+- NFR-6 — Compatibility and Responsive Design
+- NFR-7 — Maintainability
+- NFR-8 — Localization
